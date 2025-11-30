@@ -15,7 +15,7 @@ def sum_values(x: float | None = None, y: float | None = None):
     """Return the sum of query params x and y."""
     if x is None or y is None:
         raise HTTPException(status_code=400, detail="Both x and y query params are required.")
-    return {"result": x + y}
+    return {"result": x + y, "version": "v2"}
 
 
 if __name__ == "__main__":
